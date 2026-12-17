@@ -367,7 +367,7 @@ function CountersContent() {
           <div className="flex items-center gap-4 sm:gap-6">
             <button
               onClick={() => setShowFilters(!showFilters)}
-              className={`px-5 py-2.5 border border-gray-900 text-xs sm:text-sm font-bold uppercase tracking-wider rounded-xs transition-all duration-200 cursor-pointer flex items-center gap-2 active:scale-98 ${
+              className={`px-5 py-2.5 border border-gray-900 text-xs sm:text-sm font-bold uppercase tracking-wider rounded-xs transition-[background-color,color,transform] duration-200 ease-out cursor-pointer flex items-center gap-2 active:scale-[0.98] ${
                 showFilters || activeFilterCount > 0
                   ? "bg-gray-900 text-white shadow-xs"
                   : "bg-white text-gray-900 hover:bg-gray-50"

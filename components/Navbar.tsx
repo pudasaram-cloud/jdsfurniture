@@ -402,7 +402,7 @@ export default function Navbar() {
                     onClick={() => handleNavClick(item)}
                     aria-expanded={isMenuOpen ? "true" : undefined}
                     aria-haspopup={isExpandable ? "true" : undefined}
-                    className={`group/nav relative py-2 text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center gap-1.5 ${
+                    className={`group/nav relative py-2 text-sm font-semibold transition-colors duration-200 ease-out cursor-pointer flex items-center gap-1.5 ${
                       isActive
                         ? "text-gray-900 font-bold"
                         : "text-gray-600 hover:text-gray-900"
@@ -452,11 +452,11 @@ export default function Navbar() {
                               <button
                                 key={subItem.id}
                                 onClick={() => handleSubItemClick("/counters", "Counters", subItem.name)}
-                                className="group/item relative flex items-center text-left cursor-pointer transition-all duration-200 w-full py-0.5"
+                                className="group/item relative flex items-center text-left cursor-pointer w-full py-0.5"
                               >
-                                <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/item:translate-x-1.5">
+                                <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/item:translate-x-1.5">
                                   {subItem.name}
-                                  <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/item:w-full" />
+                                  <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/item:scale-x-100" />
                                 </span>
                               </button>
                             ))}
@@ -484,7 +484,7 @@ export default function Navbar() {
                   el.scrollIntoView({ behavior: "smooth" });
                 }
               }}
-              className="px-5 py-2.5 border border-gray-900 text-gray-900 text-xs sm:text-sm font-semibold rounded-md hover:bg-gray-900 hover:text-white transition-all duration-300 cursor-pointer shadow-xs active:scale-95 hover:shadow-md"
+              className="btn-water-black px-5 py-2.5 border border-gray-900 text-xs sm:text-sm font-semibold rounded-md cursor-pointer shadow-xs active:scale-[0.98] hover:shadow-md"
             >
               Get in Touch
             </button>
@@ -543,9 +543,9 @@ export default function Navbar() {
                         onClick={() => handleSubItemClick("/tables", "Tables", subItem.name)}
                         className="group/office flex items-center text-left w-full py-0.5 cursor-pointer"
                       >
-                        <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/office:translate-x-1.5">
+                        <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/office:translate-x-1.5">
                           {subItem.name}
-                          <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/office:w-full" />
+                          <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/office:scale-x-100" />
                         </span>
                       </button>
                     ))}
@@ -565,9 +565,9 @@ export default function Navbar() {
                         onClick={() => handleSubItemClick("/tables", "Tables", subItem.name)}
                         className="group/home flex items-center text-left w-full py-0.5 cursor-pointer"
                       >
-                        <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/home:translate-x-1.5">
+                        <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/home:translate-x-1.5">
                           {subItem.name}
-                          <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/home:w-full" />
+                          <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/home:scale-x-100" />
                         </span>
                       </button>
                     ))}
@@ -658,9 +658,9 @@ export default function Navbar() {
                           onClick={() => handleSubItemClick("/cupboards", "Cupboards", subItem.name)}
                           className="group/cupboard flex items-center text-left w-full py-0.5 cursor-pointer"
                         >
-                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/cupboard:translate-x-1.5">
+                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/cupboard:translate-x-1.5">
                             {subItem.name}
-                            <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/cupboard:w-full" />
+                            <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/cupboard:scale-x-100" />
                           </span>
                         </button>
                       ))}
@@ -710,9 +710,9 @@ export default function Navbar() {
                           onClick={() => handleSubItemClick("/cupboards", "Cupboards", subItem.name)}
                           className="group/homecup flex items-center text-left w-full py-0.5 cursor-pointer"
                         >
-                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/homecup:translate-x-1.5">
+                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/homecup:translate-x-1.5">
                             {subItem.name}
-                            <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/homecup:w-full" />
+                            <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/homecup:scale-x-100" />
                           </span>
                         </button>
                       ))}
@@ -726,9 +726,9 @@ export default function Navbar() {
                           onClick={() => handleSubItemClick("/cupboards", "Cupboards", subItem.name)}
                           className="group/homerack flex items-center text-left w-full py-0.5 cursor-pointer"
                         >
-                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-all duration-200 group-hover/homerack:translate-x-1.5">
+                          <span className="relative text-[15px] sm:text-[16px] font-semibold text-gray-900 font-sans tracking-tight transition-transform duration-200 ease-out group-hover/homerack:translate-x-1.5">
                             {subItem.name}
-                            <span className="absolute left-0 -bottom-0.5 w-0 h-[1.5px] bg-gray-900 transition-all duration-300 group-hover/homerack:w-full" />
+                            <span className="absolute left-0 -bottom-0.5 w-full h-[1.5px] bg-gray-900 origin-left scale-x-0 transition-transform duration-250 ease-out group-hover/homerack:scale-x-100" />
                           </span>
                         </button>
                       ))}
@@ -1037,7 +1037,7 @@ export default function Navbar() {
                   }
                 }
               }}
-              className="w-full py-3 border border-gray-900 text-gray-900 font-semibold rounded-md hover:bg-gray-900 hover:text-white transition-all text-sm cursor-pointer shadow-xs active:scale-95"
+              className="btn-water-black w-full py-3 border border-gray-900 font-semibold rounded-md text-sm cursor-pointer shadow-xs active:scale-[0.98]"
             >
               Get in Touch
             </button>

@@ -202,7 +202,7 @@ export default function ProductFaqSection({ product }: ProductFaqSectionProps) {
             <div>
               <button
                 type="submit"
-                className="px-8 py-3.5 border border-black bg-black text-white hover:bg-white hover:text-black text-xs sm:text-sm font-semibold tracking-wider rounded-none transition-all duration-200 cursor-pointer active:scale-95 shadow-xs font-sans"
+                className="px-8 py-3.5 border border-black bg-black text-white hover:bg-white hover:text-black text-xs sm:text-sm font-semibold tracking-wider rounded-none transition-[background-color,color,transform] duration-200 ease-out cursor-pointer active:scale-[0.98] shadow-xs font-sans"
               >
                 Send message
               </button>

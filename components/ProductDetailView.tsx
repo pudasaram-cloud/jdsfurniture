@@ -269,26 +269,26 @@ export default function ProductDetailView({
               </span>
             </div>
 
-            {/* 3. Two Main Action Buttons matching Screenshot (Adaptive full-width on mobile) */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-1">
+            {/* 3. Two Main Action Buttons matching Screenshot (Always side-by-side on sm+) */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3 pt-1">
               
               {/* Button 1: DISCUSSES YOUR PROJECT -> */}
               <button
                 onClick={handleDiscussProjectWhatsApp}
-                className="w-full sm:w-auto h-[48px] sm:h-[56px] px-6 sm:px-8 border border-black bg-white text-black font-bold uppercase tracking-wider text-xs sm:text-[13px] md:text-sm rounded-none transition-transform duration-200 hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2.5 sm:gap-3 group cursor-pointer whitespace-nowrap shadow-xs"
+                className="w-full sm:w-auto shrink-0 h-[46px] sm:h-[52px] px-4 sm:px-5 xl:px-6 border border-black bg-white text-black hover:bg-gray-50 font-bold uppercase tracking-wide text-xs lg:text-[12px] xl:text-[13px] rounded-none transition-[background-color,box-shadow,transform] duration-200 ease-out active:scale-[0.98] flex items-center justify-center gap-2 group cursor-pointer whitespace-nowrap shadow-xs hover:shadow-md"
               >
                 <span className="whitespace-nowrap font-sans">DISCUSSES YOUR PROJECT</span>
-                <span className="text-base sm:text-lg font-normal leading-none transition-transform duration-200 group-hover:translate-x-1 shrink-0">→</span>
+                <span className="text-sm sm:text-base font-normal leading-none transition-transform duration-200 ease-out group-hover:translate-x-1 shrink-0">→</span>
               </button>
 
               {/* Button 2: Contact whatsapp */}
               <button
                 onClick={handleDirectWhatsAppChat}
-                className="w-full sm:w-auto h-[48px] sm:h-[56px] px-5 sm:px-6 border border-black bg-white text-black font-semibold tracking-tight text-xs sm:text-[13px] md:text-sm rounded-none transition-all duration-200 hover:bg-black hover:text-white hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2.5 sm:gap-3 group cursor-pointer whitespace-nowrap shadow-xs"
+                className="btn-water-black w-full sm:w-auto shrink-0 h-[46px] sm:h-[52px] px-4 sm:px-5 xl:px-6 border border-black font-semibold tracking-tight text-xs lg:text-[12px] xl:text-[13px] rounded-none active:scale-[0.98] flex items-center justify-center gap-2 group cursor-pointer whitespace-nowrap shadow-xs hover:shadow-md"
               >
                 <span className="whitespace-nowrap font-sans">Contact whatsapp</span>
                 <svg
-                  className="w-5 h-5 sm:w-6 sm:h-6 fill-current shrink-0 transition-colors duration-200"
+                  className="w-4 h-4 sm:w-5 sm:h-5 fill-current shrink-0"
                   viewBox="0 0 24 24"
                 >
                   <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.45 0-2.87-.38-4.12-1.1l-.3-.17-3.12.82.83-3.04-.19-.3a8.21 8.21 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24M8.53 7.33c-.2 0-.44.05-.67.28-.23.23-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.78.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.06-.1-.23-.17-.48-.29s-1.48-.73-1.71-.81c-.23-.08-.4-.12-.57.12-.17.25-.66.82-.81.99-.15.17-.3.19-.55.07-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.77-1.84-.21-.48-.42-.42-.58-.43h-.5z" />
@@ -308,11 +308,11 @@ export default function ProductDetailView({
                 {/* Facebook (Fixed smooth circle) */}
                 <button
                   onClick={() => handleShare("facebook")}
-                  className="hover:scale-125 transition-transform duration-200 cursor-pointer flex items-center justify-center p-0.5"
+                  className="group p-0.5 cursor-pointer flex items-center justify-center"
                   title="Share on Facebook"
                   aria-label="Share on Facebook"
                 >
-                  <svg className="w-6 h-6 fill-current text-gray-900" viewBox="0 0 24 24">
+                  <svg className="w-6 h-6 fill-current text-gray-900 transition-transform duration-200 ease-out group-hover:scale-125" viewBox="0 0 24 24">
                     <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v7.005C18.343 21.144 22 17.008 22 12c0-5.523-4.477-10-10-10z" />
                   </svg>
                 </button>
@@ -320,11 +320,11 @@ export default function ProductDetailView({
                 {/* Instagram */}
                 <button
                   onClick={() => handleShare("instagram")}
-                  className="hover:scale-125 transition-transform duration-200 cursor-pointer flex items-center justify-center p-0.5"
+                  className="group p-0.5 cursor-pointer flex items-center justify-center"
                   title="Share / View on Instagram"
                   aria-label="Share on Instagram"
                 >
-                  <svg className="w-6 h-6 fill-none stroke-current stroke-[1.8]" viewBox="0 0 24 24">
+                  <svg className="w-6 h-6 fill-none stroke-current stroke-[1.8] transition-transform duration-200 ease-out group-hover:scale-125" viewBox="0 0 24 24">
                     <rect x="2" y="2" width="20" height="20" rx="5.5" ry="5.5" />
                     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                     <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
@@ -334,11 +334,11 @@ export default function ProductDetailView({
                 {/* WhatsApp (Enlarged full 24x24 size matching all other icons) */}
                 <button
                   onClick={() => handleShare("whatsapp")}
-                  className="hover:scale-125 transition-transform duration-200 cursor-pointer flex items-center justify-center p-0.5"
+                  className="group p-0.5 cursor-pointer flex items-center justify-center"
                   title="Share via WhatsApp"
                   aria-label="Share via WhatsApp"
                 >
-                  <svg className="w-6 h-6 fill-current text-gray-900" viewBox="0 0 24 24">
+                  <svg className="w-6 h-6 fill-current text-gray-900 transition-transform duration-200 ease-out group-hover:scale-125" viewBox="0 0 24 24">
                     <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.45 0-2.87-.38-4.12-1.1l-.3-.17-3.12.82.83-3.04-.19-.3a8.21 8.21 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24M8.53 7.33c-.2 0-.44.05-.67.28-.23.23-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.78.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.06-.1-.23-.17-.48-.29s-1.48-.73-1.71-.81c-.23-.08-.4-.12-.57.12-.17.25-.66.82-.81.99-.15.17-.3.19-.55.07-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.55-1.33-.77-1.84-.21-.48-.42-.42-.58-.43h-.5z" />
                   </svg>
                 </button>
@@ -346,11 +346,11 @@ export default function ProductDetailView({
                 {/* X / Twitter */}
                 <button
                   onClick={() => handleShare("twitter")}
-                  className="hover:scale-125 transition-transform duration-200 cursor-pointer flex items-center justify-center p-0.5"
+                  className="group p-0.5 cursor-pointer flex items-center justify-center"
                   title="Share on X"
                   aria-label="Share on X"
                 >
-                  <svg className="w-6 h-6 fill-current text-gray-900" viewBox="0 0 24 24">
+                  <svg className="w-6 h-6 fill-current text-gray-900 transition-transform duration-200 ease-out group-hover:scale-125" viewBox="0 0 24 24">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
                 </button>

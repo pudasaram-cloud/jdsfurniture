@@ -279,7 +279,7 @@ export default function ContactSection() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full px-8 py-3.5 bg-gray-900 hover:bg-black text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-none font-sans transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer shadow-md hover:shadow-xl active:scale-95 disabled:opacity-75 group"
+                      className="w-full px-8 py-3.5 bg-gray-900 hover:bg-black text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-none font-sans transition-[background-color,box-shadow,transform] duration-200 ease-out flex items-center justify-center gap-2 cursor-pointer shadow-md hover:shadow-xl active:scale-[0.98] disabled:opacity-75 group"
                     >
                       {isSubmitting ? (
                         <>
@@ -348,7 +348,7 @@ export default function ContactSection() {
                     href="https://maps.google.com/?cid=7035314787994851520"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 bg-gray-900 hover:bg-black text-white text-[11px] font-bold uppercase tracking-wider rounded-xl transition-all shadow-xs hover:shadow-md cursor-pointer active:scale-95 font-sans"
+                    className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 bg-gray-900 hover:bg-black text-white text-[11px] font-bold uppercase tracking-wider rounded-xl transition-[background-color,box-shadow,transform] duration-200 ease-out shadow-xs hover:shadow-md cursor-pointer active:scale-[0.98] font-sans"
                   >
                     <span>Directions</span>
                     <Navigation size={12} />

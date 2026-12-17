@@ -93,9 +93,9 @@ export default function CategorySection() {
                 key={cat.id}
                 href={cat.href}
                 onClick={(e) => handleCategoryClick(e, cat.href)}
-                className="group flex flex-col items-center cursor-pointer transition-transform duration-300 hover:-translate-y-1 block"
+                className="group flex flex-col items-center cursor-pointer block"
               >
-                <div className="relative w-full aspect-[4/5] rounded-none overflow-hidden transition-all duration-300">
+                <div className="relative w-full aspect-[4/5] rounded-none overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1">
                   <Image
                     src={cat.image}
                     alt={cat.name}
@@ -121,9 +121,9 @@ export default function CategorySection() {
                   key={cat.id}
                   href={cat.href}
                   onClick={(e) => handleCategoryClick(e, cat.href)}
-                  className="group flex flex-col items-center cursor-pointer transition-transform duration-300 hover:-translate-y-1 block"
+                  className="group flex flex-col items-center cursor-pointer block"
                 >
-                  <div className="relative w-full aspect-[4/5] rounded-none overflow-hidden transition-all duration-300">
+                  <div className="relative w-full aspect-[4/5] rounded-none overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1">
                     <Image
                       src={cat.image}
                       alt={cat.name}
@@ -163,10 +163,10 @@ export default function CategorySection() {
                     const el = document.querySelector("#contact");
                     if (el) el.scrollIntoView({ behavior: "smooth" });
                   }}
-                  className="inline-flex items-center gap-3 px-6 py-3.5 border border-gray-900 text-gray-900 text-xs sm:text-sm font-bold tracking-wider uppercase rounded-none hover:bg-gray-900 hover:text-white transition-all duration-300 cursor-pointer shadow-xs active:scale-95 group font-sans"
+                  className="btn-water-black inline-flex items-center gap-3 px-6 py-3.5 border border-gray-900 text-xs sm:text-sm font-bold tracking-wider uppercase rounded-none cursor-pointer shadow-xs hover:shadow-md active:scale-[0.98] group font-sans"
                 >
                   <span>START YOUR CUSTOM DESIGN</span>
-                  <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+                  <ArrowRight size={16} className="transition-transform duration-200 ease-out group-hover:translate-x-1" />
                 </button>
               </div>
             </motion.div>

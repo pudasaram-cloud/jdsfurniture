@@ -175,7 +175,7 @@ export default function Footer({ minimal = false }: FooterProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`Visit our ${social.name}`}
-                      className={`w-10 h-10 rounded-lg bg-white border border-gray-200 text-gray-600 flex items-center justify-center shadow-xs transition-all duration-300 ${social.hoverClass} hover:scale-105 hover:shadow-md`}
+                      className={`w-10 h-10 rounded-lg bg-white border border-gray-200 text-gray-600 flex items-center justify-center shadow-xs transition-[background-color,color,border-color,box-shadow] duration-200 ease-out ${social.hoverClass} hover:shadow-md`}
                     >
                       {social.icon}
                     </a>
@@ -195,10 +195,10 @@ export default function Footer({ minimal = false }: FooterProps) {
                   <li key={`${link.name}-${link.href}`}>
                     <Link
                       href={link.href}
-                      className="text-gray-500 hover:text-gray-900 hover:translate-x-1 inline-flex items-center gap-1.5 transition-all duration-200"
+                      className="group text-gray-500 hover:text-gray-900 inline-flex items-center gap-1.5 transition-colors duration-200"
                     >
                       <span className="text-gray-400">›</span>
-                      <span>{link.name}</span>
+                      <span className="transition-transform duration-200 ease-out group-hover:translate-x-1">{link.name}</span>
                     </Link>
                   </li>
                 ))}
@@ -216,10 +216,10 @@ export default function Footer({ minimal = false }: FooterProps) {
                   <li key={service.name}>
                     <Link
                       href={service.href.startsWith("#") ? `/${service.href}` : service.href}
-                      className="text-gray-500 hover:text-gray-900 hover:translate-x-1 inline-flex items-center gap-1.5 transition-all duration-200"
+                      className="group text-gray-500 hover:text-gray-900 inline-flex items-center gap-1.5 transition-colors duration-200"
                     >
                       <span className="text-gray-400">›</span>
-                      <span>{service.name}</span>
+                      <span className="transition-transform duration-200 ease-out group-hover:translate-x-1">{service.name}</span>
                     </Link>
                   </li>
                 ))}
@@ -352,7 +352,7 @@ export default function Footer({ minimal = false }: FooterProps) {
                   </div>
                   <button
                     type="submit"
-                    className="px-6 py-3 bg-gray-900 hover:bg-black text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-lg transition-all duration-300 flex items-center justify-center gap-2 shrink-0 cursor-pointer shadow-md hover:shadow-xl active:scale-95"
+                    className="px-6 py-3 bg-gray-900 hover:bg-black text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-lg transition-[background-color,box-shadow,transform] duration-200 ease-out flex items-center justify-center gap-2 shrink-0 cursor-pointer shadow-md hover:shadow-xl active:scale-[0.98]"
                   >
                     <span>{subscribed ? "Subscribed!" : "Get Catalog"}</span>
                     <Send size={14} className="transition-transform group-hover:translate-x-0.5" />
@@ -418,7 +418,7 @@ export default function Footer({ minimal = false }: FooterProps) {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Visit our ${social.name}`}
-                    className={`w-10 h-10 rounded-lg bg-white border border-gray-200 text-gray-600 flex items-center justify-center shadow-xs transition-all duration-300 ${social.hoverClass} hover:scale-105 hover:shadow-md`}
+                    className={`w-10 h-10 rounded-lg bg-white border border-gray-200 text-gray-600 flex items-center justify-center shadow-xs transition-[background-color,color,border-color,box-shadow] duration-200 ease-out ${social.hoverClass} hover:shadow-md`}
                   >
                     {social.icon}
                   </a>
@@ -446,10 +446,10 @@ export default function Footer({ minimal = false }: FooterProps) {
                   <a
                     href={link.href}
                     onClick={(e) => handleSmoothScroll(e, link.href)}
-                    className="text-gray-500 hover:text-gray-900 hover:translate-x-1 inline-flex items-center gap-1.5 transition-all duration-200"
+                    className="group text-gray-500 hover:text-gray-900 inline-flex items-center gap-1.5 transition-colors duration-200"
                   >
                     <span className="text-gray-400">›</span>
-                    <span>{link.name}</span>
+                    <span className="transition-transform duration-200 ease-out group-hover:translate-x-1">{link.name}</span>
                   </a>
                 </li>
               ))}
@@ -474,10 +474,10 @@ export default function Footer({ minimal = false }: FooterProps) {
                   <a
                     href={service.href}
                     onClick={(e) => handleSmoothScroll(e, service.href)}
-                    className="text-gray-500 hover:text-gray-900 hover:translate-x-1 inline-flex items-center gap-1.5 transition-all duration-200"
+                    className="group text-gray-500 hover:text-gray-900 inline-flex items-center gap-1.5 transition-colors duration-200"
                   >
                     <span className="text-gray-400">›</span>
-                    <span>{service.name}</span>
+                    <span className="transition-transform duration-200 ease-out group-hover:translate-x-1">{service.name}</span>
                   </a>
                 </li>
               ))}

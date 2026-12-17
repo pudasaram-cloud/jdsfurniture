@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import CategorySection from "@/components/CategorySection";
+import HomeDecorationSection from "@/components/HomeDecorationSection";
 import OfferSection from "@/components/OfferSection";
 import FeaturedFurniture from "@/components/FeaturedFurniture";
 import CustomFurnitureSection from "@/components/CustomFurnitureSection";
@@ -21,6 +22,9 @@ export default function Home() {
       <div className="relative z-10 bg-white">
         {/* Shop By Category & Custom Vision Section */}
         <CategorySection />
+
+        {/* Home Decoration Section */}
+        <HomeDecorationSection />
 
         {/* Special Offers Section */}
         <OfferSection />

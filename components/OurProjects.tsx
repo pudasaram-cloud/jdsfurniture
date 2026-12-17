@@ -290,10 +290,10 @@ export default function OurProjects() {
                   const el = document.querySelector("#contact");
                   if (el) el.scrollIntoView({ behavior: "smooth" });
                 }}
-                className="inline-flex items-center gap-2 px-6 py-3 border border-gray-900 text-gray-900 bg-white/50 hover:bg-gray-900 hover:text-white font-bold text-xs sm:text-sm tracking-wider uppercase rounded-xs transition-all duration-300 shadow-xs hover:shadow-md cursor-pointer active:scale-95 group"
+                className="btn-water-black inline-flex items-center gap-2 px-6 py-3 border border-gray-900 font-bold text-xs sm:text-sm tracking-wider uppercase rounded-xs shadow-xs hover:shadow-md cursor-pointer active:scale-[0.98] group"
               >
                 <span>DISCUSS YOUR PROJECT</span>
-                <ArrowRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
+                <ArrowRight size={16} className="transition-transform duration-200 ease-out group-hover:translate-x-1" />
               </button>
             </div>
           </div>
@@ -352,7 +352,7 @@ export default function OurProjects() {
                 <button
                   onClick={handlePrev}
                   aria-label="Previous Project"
-                  className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/40 hover:bg-black/80 backdrop-blur-md text-white border border-white/20 flex items-center justify-center transition-all duration-300 cursor-pointer active:scale-90 shadow-lg"
+                  className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/40 hover:bg-black/80 backdrop-blur-md text-white border border-white/20 flex items-center justify-center transition-[background-color,border-color,transform] duration-200 ease-out cursor-pointer active:scale-95 shadow-lg"
                 >
                   <ChevronLeft className="w-6 h-6" />
                 </button>
@@ -360,7 +360,7 @@ export default function OurProjects() {
                 <button
                   onClick={handleNext}
                   aria-label="Next Project"
-                  className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/40 hover:bg-black/80 backdrop-blur-md text-white border border-white/20 flex items-center justify-center transition-all duration-300 cursor-pointer active:scale-90 shadow-lg"
+                  className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 z-30 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/40 hover:bg-black/80 backdrop-blur-md text-white border border-white/20 flex items-center justify-center transition-[background-color,border-color,transform] duration-200 ease-out cursor-pointer active:scale-95 shadow-lg"
                 >
                   <ChevronRight className="w-6 h-6" />
                 </button>

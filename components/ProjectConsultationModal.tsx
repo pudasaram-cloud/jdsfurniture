@@ -122,7 +122,7 @@ export default function ProjectConsultationModal({
                 <button
                   type="button"
                   onClick={onClose}
-                  className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/10 hover:bg-white/20 active:scale-90 text-neutral-300 hover:text-white transition-all cursor-pointer z-10"
+                  className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/10 hover:bg-white/20 active:scale-95 text-neutral-300 hover:text-white transition-[background-color,color,transform] duration-200 ease-out cursor-pointer z-10"
                   aria-label="Close modal"
                 >
                   <X size={18} className="sm:w-5 sm:h-5" />
@@ -157,7 +157,7 @@ export default function ProjectConsultationModal({
                     <button
                       type="button"
                       onClick={handleWhatsAppInquiry}
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm rounded-lg shadow-md transition-all active:scale-95 cursor-pointer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm rounded-lg shadow-md transition-[background-color,box-shadow,transform] duration-200 ease-out active:scale-[0.98] cursor-pointer"
                     >
                       <MessageSquare size={16} />
                       <span>Connect Instantly on WhatsApp</span>
@@ -338,7 +338,7 @@ export default function ProjectConsultationModal({
 
                     <button
                       type="submit"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-900 hover:bg-black text-white font-bold text-xs tracking-wider uppercase rounded-lg shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-900 hover:bg-black text-white font-bold text-xs tracking-wider uppercase rounded-lg shadow-md hover:shadow-lg active:scale-[0.98] transition-[background-color,box-shadow,transform] duration-200 ease-out cursor-pointer"
                     >
                       <Send size={14} />
                       <span>Submit Request</span>

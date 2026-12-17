@@ -136,7 +136,7 @@ export default function CustomFurnitureSection() {
               type="button"
               onClick={() => handleScroll("left")}
               aria-label="Previous custom furniture"
-              className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-black bg-white text-black hover:bg-black hover:text-white transition-all duration-200 flex items-center justify-center cursor-pointer active:scale-95 shadow-xs"
+              className="btn-water-black w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-black flex items-center justify-center cursor-pointer active:scale-95 shadow-xs"
             >
               <ChevronLeft size={20} className="stroke-[2]" />
             </button>
@@ -146,7 +146,7 @@ export default function CustomFurnitureSection() {
               type="button"
               onClick={() => handleScroll("right")}
               aria-label="Next custom furniture"
-              className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-black bg-white text-black hover:bg-black hover:text-white transition-all duration-200 flex items-center justify-center cursor-pointer active:scale-95 shadow-xs"
+              className="btn-water-black w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-black flex items-center justify-center cursor-pointer active:scale-95 shadow-xs"
             >
               <ChevronRight size={20} className="stroke-[2]" />
             </button>

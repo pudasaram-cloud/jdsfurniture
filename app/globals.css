@@ -155,3 +155,66 @@
   }
 }
 
+/* Smooth Bottom-to-Top Liquid Black Hover Effect (Zero Glitch / Zero White-Flash) */
+.btn-water-black {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #ffffff;
+  color: #111827;
+  transform: translateZ(0);
+  transition:
+    color 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.15s ease;
+}
+
+.btn-water-black::before {
+  content: "";
+  position: absolute;
+  left: -14%;
+  right: -14%;
+  top: 102%;
+  height: 240%;
+  background-color: #111827;
+  border-radius: 44% 44% 0 0;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.btn-water-black:not(:disabled):hover {
+  color: #ffffff;
+  border-color: #111827;
+  transition:
+    color 0.3s cubic-bezier(0.22, 1, 0.36, 1) 0.06s,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.15s ease;
+}
+
+.btn-water-black:not(:disabled):hover::before {
+  transform: translate3d(0, -76%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-water-black::before {
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    border-radius: 0;
+    transform: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .btn-water-black:not(:disabled):hover::before {
+    transform: none;
+    opacity: 1;
+  }
+}
+

@@ -44,7 +44,7 @@ export default function QuickContactButton({
       disabled={cooldown}
       title={`Quick Contact for ${title}`}
       aria-label={`Quick Contact for ${title}`}
-      className={`w-full flex items-center justify-center px-4 py-2.5 border border-gray-900 text-gray-900 font-bold text-xs sm:text-sm tracking-wider uppercase rounded-xs hover:bg-gray-900 hover:text-white transition-all duration-300 group/btn cursor-pointer ${
+      className={`btn-water-black w-full flex items-center justify-center px-4 py-2.5 border border-gray-900 font-bold text-xs sm:text-sm tracking-wider uppercase rounded-xs active:scale-[0.98] group/btn cursor-pointer ${
         cooldown ? "opacity-70 cursor-not-allowed" : ""
       } ${className}`}
     >

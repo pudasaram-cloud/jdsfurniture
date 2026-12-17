@@ -64,14 +64,14 @@ export default function CookieConsent() {
             <button
               type="button"
               onClick={handleDecline}
-              className="flex-1 sm:flex-none px-4 py-2 border border-gray-300 hover:border-gray-400 text-gray-700 hover:bg-gray-100 rounded-lg text-xs font-semibold uppercase tracking-wider transition-all cursor-pointer active:scale-95"
+              className="flex-1 sm:flex-none px-4 py-2 border border-gray-300 hover:border-gray-400 text-gray-700 hover:bg-gray-100 rounded-lg text-xs font-semibold uppercase tracking-wider transition-[background-color,border-color,color,transform] duration-200 ease-out cursor-pointer active:scale-[0.98]"
             >
               Decline
             </button>
             <button
               type="button"
               onClick={handleAccept}
-              className="flex-1 sm:flex-none px-5 py-2 bg-gray-900 hover:bg-black text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-all cursor-pointer active:scale-95 shadow-sm hover:shadow-md"
+              className="flex-1 sm:flex-none px-5 py-2 bg-gray-900 hover:bg-black text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-[background-color,box-shadow,transform] duration-200 ease-out cursor-pointer active:scale-[0.98] shadow-sm hover:shadow-md"
             >
               Accept All
             </button>

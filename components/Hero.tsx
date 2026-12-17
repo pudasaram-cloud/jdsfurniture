@@ -62,7 +62,7 @@ export default function Hero() {
             </span>
             <span className="text-black">Dream</span>
             <br />
-            <span className="text-black">Furniture</span>
+            <span className="text-black">Furniture</span> 
           </motion.h1>
 
           {/* ========================================================= */}
@@ -76,7 +76,7 @@ export default function Hero() {
           >
             <Link
               href="/tables"
-              className="inline-flex items-center justify-center px-8 sm:px-11 py-3.5 sm:py-4 bg-[#338DEF] hover:bg-[#2075D8] text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase rounded-md sm:rounded-lg shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-[1.04] active:scale-95 cursor-pointer"
+              className="inline-flex items-center justify-center px-8 sm:px-11 py-3.5 sm:py-4 bg-[#338DEF] hover:bg-[#2075D8] text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase rounded-md sm:rounded-lg shadow-xl hover:shadow-2xl transition-[background-color,box-shadow,transform] duration-200 ease-out active:scale-[0.98] cursor-pointer"
             >
               EXPLORE COLLECTION
             </Link>
