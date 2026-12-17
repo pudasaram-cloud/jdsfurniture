@@ -150,12 +150,11 @@ export default function Footer({ minimal = false }: FooterProps) {
                 className="inline-flex items-center group transition-opacity hover:opacity-90 py-1"
               >
                 <Image
-                  src="/assets/jds-logo.png"
+                  src="/assets/logo-christmas.png"
                   alt="JDS Furniture Logo"
-                  width={150}
-                  height={65}
-                  style={{ aspectRatio: "150/65" }}
-                  className="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                  width={200}
+                  height={113}
+                  className="h-14 sm:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 />
               </Link>
 
@@ -394,12 +393,11 @@ export default function Footer({ minimal = false }: FooterProps) {
               className="inline-flex items-center group transition-opacity hover:opacity-90 py-1"
             >
               <Image
-                src="/assets/jds-logo.png"
+                src="/assets/logo-christmas.png"
                 alt="JDS Furniture Logo"
-                width={150}
-                height={65}
-                style={{ aspectRatio: "150/65" }}
-                className="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                width={200}
+                height={113}
+                className="h-14 sm:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               />
             </Link>
 

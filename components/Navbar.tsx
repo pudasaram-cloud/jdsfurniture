@@ -374,12 +374,11 @@ export default function Navbar() {
             className="flex items-center group transition-opacity hover:opacity-90 py-1"
           >
             <Image
-              src="/assets/jds-logo.png"
+              src="/assets/logo-christmas.png"
               alt="JDS Furniture Logo"
-              width={160}
-              height={70}
-              style={{ aspectRatio: "160/70" }}
-              className="h-8 sm:h-10 md:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              width={200}
+              height={113}
+              className="h-11 sm:h-14 md:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               priority
             />
           </Link>
