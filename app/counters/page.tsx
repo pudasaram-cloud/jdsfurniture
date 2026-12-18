@@ -26,7 +26,6 @@ function CountersContent() {
   const [showFilters, setShowFilters] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string>(categoryParam);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>(typeParam);
-  const [priceRange, setPriceRange] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [sortBy, setSortBy] = useState<"featured" | "price-asc" | "price-desc" | "name">("featured");
   const [currentPage, setCurrentPage] = useState(1);
@@ -51,17 +50,6 @@ function CountersContent() {
       result = result.filter((p) => p.subcategory === selectedSubcategory);
     }
 
-    // Price Range Filter
-    if (priceRange === "under-50k") {
-      result = result.filter((p) => p.numericPrice < 50000);
-    } else if (priceRange === "50k-70k") {
-      result = result.filter((p) => p.numericPrice >= 50000 && p.numericPrice <= 70000);
-    } else if (priceRange === "70k-90k") {
-      result = result.filter((p) => p.numericPrice >= 70000 && p.numericPrice <= 90000);
-    } else if (priceRange === "above-90k") {
-      result = result.filter((p) => p.numericPrice > 90000);
-    }
-
     // Search Query (by code or title)
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase().trim();
@@ -83,7 +71,7 @@ function CountersContent() {
     }
 
     return result;
-  }, [selectedCategory, selectedSubcategory, priceRange, searchQuery, sortBy]);
+  }, [selectedCategory, selectedSubcategory, searchQuery, sortBy]);
 
   // Total Pages Calculation
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / ITEMS_PER_PAGE));
@@ -97,7 +85,7 @@ function CountersContent() {
   // Reset to page 1 whenever filters change
   useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, selectedSubcategory, priceRange, searchQuery, sortBy]);
+  }, [selectedCategory, selectedSubcategory, searchQuery, sortBy]);
 
   // Lock background body scroll when mobile filter drawer is open
   useEffect(() => {
@@ -124,13 +112,11 @@ function CountersContent() {
   const activeFilterCount =
     (selectedCategory !== "All" ? 1 : 0) +
     (selectedSubcategory ? 1 : 0) +
-    (priceRange !== "all" ? 1 : 0) +
     (searchQuery.trim() ? 1 : 0);
 
   const resetFilters = () => {
     setSelectedCategory("All");
     setSelectedSubcategory("");
-    setPriceRange("all");
     setSearchQuery("");
     setSortBy("featured");
     setCurrentPage(1);
@@ -263,48 +249,6 @@ function CountersContent() {
                   }`}
                 >
                   {sub}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* 3. Price Range */}
-      <div className="space-y-2.5">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-gray-900 font-sans pb-1.5 border-b border-gray-100">
-          Price Range
-        </h4>
-        <div className="flex flex-col space-y-2 text-xs">
-          {[
-            { id: "all", label: "All Prices" },
-            { id: "under-50k", label: "Under LKR 50,000" },
-            { id: "50k-70k", label: "LKR 50,000 – 70,000" },
-            { id: "70k-90k", label: "LKR 70,000 – 90,000" },
-            { id: "above-90k", label: "Above LKR 90,000" },
-          ].map((item) => {
-            const isSelected = priceRange === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => setPriceRange(item.id)}
-                className="flex items-center gap-2 text-left cursor-pointer group py-0.5"
-              >
-                <div
-                  className={`w-3.5 h-3.5 rounded-full border flex items-center justify-center transition-colors ${
-                    isSelected
-                      ? "border-black bg-black"
-                      : "border-gray-300 group-hover:border-black"
-                  }`}
-                >
-                  {isSelected && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
-                </div>
-                <span
-                  className={`transition-colors ${
-                    isSelected ? "font-bold text-black" : "text-gray-600 group-hover:text-black"
-                  }`}
-                >
-                  {item.label}
                 </span>
               </button>
             );

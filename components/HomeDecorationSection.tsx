@@ -136,15 +136,120 @@ export default function HomeDecorationSection() {
                   ? undefined
                   : { y: vaseY, scale: vaseScale }
               }
-              className="relative w-full max-w-[360px] sm:max-w-[420px] lg:max-w-full aspect-[3/4] will-change-transform"
+              className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-full pr-12 sm:pr-16 pb-11 sm:pb-14 will-change-transform"
             >
-              <Image
-                src="/assets/home-deco2.png"
-                alt="Handcrafted mosaic floor vase for luxury home decoration"
-                fill
-                className="object-contain object-center select-none"
-                sizes="(max-width: 1024px) 90vw, 40vw"
-              />
+              <div className="relative w-full aspect-[3/4]">
+                <Image
+                  src="/assets/home-deco2.png"
+                  alt="Handcrafted mosaic floor vase for luxury home decoration"
+                  fill
+                  className="object-contain object-center select-none"
+                  sizes="(max-width: 1024px) 90vw, 40vw"
+                />
+
+                {/* ======================================================
+                    RIGHT DIMENSION GUIDE: HEIGHT (4.5 ft)
+                   ====================================================== */}
+                <div
+                  aria-label="Vase height 4.5 feet"
+                  className="pointer-events-none select-none absolute top-[1.5%] bottom-[2.5%] -right-9 sm:-right-12 flex flex-col items-center justify-between w-10 sm:w-12"
+                >
+                  {/* Top End Tick */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { opacity: 0, scaleX: 0 }}
+                    whileInView={{ opacity: 1, scaleX: 1 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.4, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+                    className="w-2.5 h-[1.5px] bg-gray-400 shrink-0"
+                  />
+
+                  {/* Upper Vertical Line */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { scaleY: 0 }}
+                    whileInView={{ scaleY: 1 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.65, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                    className="w-[1.5px] flex-1 bg-gradient-to-b from-gray-400/90 to-gray-300/80 origin-top"
+                  />
+
+                  {/* Centered Height Label */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { opacity: 0, scale: 0.88 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.45, delay: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                    className="py-2 text-xs sm:text-[13px] font-bold tracking-tight text-gray-900 font-sans whitespace-nowrap"
+                  >
+                    4.5 ft
+                  </motion.span>
+
+                  {/* Lower Vertical Line */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { scaleY: 0 }}
+                    whileInView={{ scaleY: 1 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.65, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                    className="w-[1.5px] flex-1 bg-gradient-to-t from-gray-400/90 to-gray-300/80 origin-bottom"
+                  />
+
+                  {/* Bottom End Tick */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { opacity: 0, scaleX: 0 }}
+                    whileInView={{ opacity: 1, scaleX: 1 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.4, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+                    className="w-2.5 h-[1.5px] bg-gray-400 shrink-0"
+                  />
+                </div>
+
+                {/* ======================================================
+                    BOTTOM DIMENSION GUIDE: WIDTH (3 ft)
+                   ====================================================== */}
+                <div
+                  aria-label="Vase width 3 feet"
+                  className="pointer-events-none select-none absolute -bottom-8 sm:-bottom-10 left-[5%] right-[11%] flex flex-col items-center"
+                >
+                  <div className="w-full flex items-center">
+                    {/* Left End Tick */}
+                    <motion.span
+                      initial={shouldReduceMotion ? false : { opacity: 0, scaleY: 0 }}
+                      whileInView={{ opacity: 1, scaleY: 1 }}
+                      viewport={{ once: true, amount: 0.35 }}
+                      transition={{ duration: 0.4, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                      className="h-2.5 w-[1.5px] bg-gray-400 shrink-0"
+                    />
+
+                    {/* Horizontal Architectural Dimension Bar */}
+                    <motion.span
+                      initial={shouldReduceMotion ? false : { scaleX: 0 }}
+                      whileInView={{ scaleX: 1 }}
+                      viewport={{ once: true, amount: 0.35 }}
+                      transition={{ duration: 0.75, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+                      className="h-[1.5px] flex-1 bg-gradient-to-r from-gray-400/90 via-gray-300 to-gray-400/90 origin-center"
+                    />
+
+                    {/* Right End Tick */}
+                    <motion.span
+                      initial={shouldReduceMotion ? false : { opacity: 0, scaleY: 0 }}
+                      whileInView={{ opacity: 1, scaleY: 1 }}
+                      viewport={{ once: true, amount: 0.35 }}
+                      transition={{ duration: 0.4, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                      className="h-2.5 w-[1.5px] bg-gray-400 shrink-0"
+                    />
+                  </div>
+
+                  {/* Centered Width Label */}
+                  <motion.span
+                    initial={shouldReduceMotion ? false : { opacity: 0, y: 6 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.35 }}
+                    transition={{ duration: 0.45, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+                    className="mt-1.5 text-xs sm:text-[13px] font-bold tracking-tight text-gray-900 font-sans whitespace-nowrap"
+                  >
+                    3 ft
+                  </motion.span>
+                </div>
+              </div>
             </motion.div>
           </motion.div>
         </div>

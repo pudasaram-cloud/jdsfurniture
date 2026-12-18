@@ -31,7 +31,6 @@ function CupboardsContent() {
   const [selectedCategory, setSelectedCategory] = useState<string>(categoryParam);
   const [selectedItemType, setSelectedItemType] = useState<string>("All Types");
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>(typeParam);
-  const [priceRange, setPriceRange] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [sortBy, setSortBy] = useState<"featured" | "price-asc" | "price-desc" | "name">("featured");
   const [currentPage, setCurrentPage] = useState(1);
@@ -61,17 +60,6 @@ function CupboardsContent() {
       result = result.filter((p) => p.subcategory === selectedSubcategory);
     }
 
-    // Price Range Filter
-    if (priceRange === "under-35k") {
-      result = result.filter((p) => p.numericPrice < 35000);
-    } else if (priceRange === "35k-60k") {
-      result = result.filter((p) => p.numericPrice >= 35000 && p.numericPrice <= 60000);
-    } else if (priceRange === "60k-85k") {
-      result = result.filter((p) => p.numericPrice >= 60000 && p.numericPrice <= 85000);
-    } else if (priceRange === "above-85k") {
-      result = result.filter((p) => p.numericPrice > 85000);
-    }
-
     // Search Query (by code or title or subcategory)
     if (searchQuery.trim()) {
       const q = searchQuery.toLowerCase().trim();
@@ -93,7 +81,7 @@ function CupboardsContent() {
     }
 
     return result;
-  }, [selectedCategory, selectedItemType, selectedSubcategory, priceRange, searchQuery, sortBy]);
+  }, [selectedCategory, selectedItemType, selectedSubcategory, searchQuery, sortBy]);
 
   // Total Pages Calculation
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / ITEMS_PER_PAGE));
@@ -107,7 +95,7 @@ function CupboardsContent() {
   // Reset to page 1 whenever filters change
   useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, selectedItemType, selectedSubcategory, priceRange, searchQuery, sortBy]);
+  }, [selectedCategory, selectedItemType, selectedSubcategory, searchQuery, sortBy]);
 
   // Lock background body scroll when mobile filter drawer is open
   useEffect(() => {
@@ -135,14 +123,12 @@ function CupboardsContent() {
     (selectedCategory !== "All" ? 1 : 0) +
     (selectedItemType !== "All Types" ? 1 : 0) +
     (selectedSubcategory ? 1 : 0) +
-    (priceRange !== "all" ? 1 : 0) +
     (searchQuery.trim() ? 1 : 0);
 
   const resetFilters = () => {
     setSelectedCategory("All");
     setSelectedItemType("All Types");
     setSelectedSubcategory("");
-    setPriceRange("all");
     setSearchQuery("");
     setSortBy("featured");
     setCurrentPage(1);
@@ -329,48 +315,6 @@ function CupboardsContent() {
                   }`}
                 >
                   {sub}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* 4. Price Range */}
-      <div className="space-y-2.5">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-gray-900 font-sans pb-1.5 border-b border-gray-100">
-          Price Range
-        </h4>
-        <div className="flex flex-col space-y-2 text-xs">
-          {[
-            { id: "all", label: "All Prices" },
-            { id: "under-35k", label: "Under LKR 35,000" },
-            { id: "35k-60k", label: "LKR 35,000 – 60,000" },
-            { id: "60k-85k", label: "LKR 60,000 – 85,000" },
-            { id: "above-85k", label: "Above LKR 85,000" },
-          ].map((item) => {
-            const isSelected = priceRange === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => setPriceRange(item.id)}
-                className="flex items-center gap-2 text-left cursor-pointer group py-0.5"
-              >
-                <div
-                  className={`w-3.5 h-3.5 rounded-full border flex items-center justify-center transition-colors ${
-                    isSelected
-                      ? "border-black bg-black"
-                      : "border-gray-300 group-hover:border-black"
-                  }`}
-                >
-                  {isSelected && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
-                </div>
-                <span
-                  className={`transition-colors ${
-                    isSelected ? "font-bold text-black" : "text-gray-600 group-hover:text-black"
-                  }`}
-                >
-                  {item.label}
                 </span>
               </button>
             );
